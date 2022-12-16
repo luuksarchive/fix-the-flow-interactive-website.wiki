@@ -18,6 +18,9 @@
 2. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt aanmelden, maar je denkt dat een wachtwoord niet verplicht is.
 3. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt je aanmelden en vult alle formulier velden correct in.
 
+## Feedback
+Foutmeldingen direct tonen bij het typen. Title is er al in html. Kijken of ik die zelf kan stylen.
+
 # Registratiepagina
 ## Taken
 1. >
