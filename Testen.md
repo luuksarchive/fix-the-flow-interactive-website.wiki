@@ -17,3 +17,10 @@
 1. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt aanmelden, maar je bent vergeten of er nou wel of niet een @ in een e-mailadres hoort.
 
 2. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt aanmelden, maar je denkt dat een wachtwoord niet verplicht is.
+
+# Registratiepagina
+## Taken
+1. >
+
+## Scenario's
+1. > 
