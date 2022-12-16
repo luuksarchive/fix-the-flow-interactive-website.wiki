@@ -1,4 +1,5 @@
-# Taken
+# Aanmeld pagina
+## Taken
 1. Ga naar de login pagina.
 2. Klik op een formulier veld.
 3. Klik buiten het formulier.
@@ -12,7 +13,7 @@
 11. Voer een wachtoord in.
 12. Klik op de knop "Aanmelden".
 
-# Scenario's
-Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt inloggen, maar je bent vergeten of er nou wel of niet een @ in een e-mailadres hoort.
+## Scenario's
+1. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt aanmelden, maar je bent vergeten of er nou wel of niet een @ in een e-mailadres hoort.
 
-Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt inloggen, maar je denkt dat een wachtwoord niet verplicht is.
+2. Je bent een vervoerder van goederen. Je hebt een account bij de Coding the Curbs Smart Zones app. Je wilt aanmelden, maar je denkt dat een wachtwoord niet verplicht is.
